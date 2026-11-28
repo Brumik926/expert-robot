@@ -1,0 +1,1 @@
+-- Etapa 1: Definícia tabuliek profiles, accounts, transactions, recipients
